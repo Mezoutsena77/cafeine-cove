@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply font-body text-espresso bg-cream;
+}
+
+h1, h2, h3, h4 {
+  @apply font-display;
+}
+
+.btn-primary {
+  @apply inline-block bg-coffee-600 hover:bg-coffee-700 text-white font-semibold px-6 py-3 rounded-full transition-colors;
+}
+
+.btn-outline {
+  @apply inline-block border border-espresso/70 hover:bg-espresso hover:text-white text-espresso font-semibold px-6 py-3 rounded-full transition-colors;
+}
+
+.section {
+  @apply max-w-6xl mx-auto px-6 py-16;
+}
